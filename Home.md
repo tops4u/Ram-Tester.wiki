@@ -5,8 +5,6 @@ This is a hobbyist project, there is no warranty of any sort and usage is on you
 
 I decided to build a tester myself with the aim of being able to test some of the common DRAM chips of the CBM computers 1980-1990.
 
--> Use the Wiki Navigation on the righthand side. 
-
 ## Introduction
 This project was started because I had bought a Commodore A2630 card with 2MB Ram at a flea market and wanted to upgrade it with 2MB Ram. On the internet I found either very expensive offers or cheap offers from Chinese dealers. I tried my luck, but of course the card refused to work with the extra RAM at first. So I wanted a test device for the required RAM. On the one hand, there were very simple projects that probably didn't test very well, or semi-professional testers with >1000U$. In the meantime, I was able to sort out the defective RAMs by (accidentally) having a bootable configuration and using the Amiga Test Kit (ATK v1.22) to find out which BITs were faulty and locate possible candidates by checking the schematic.
 
