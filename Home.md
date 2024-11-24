@@ -36,7 +36,4 @@ This tester should work with the following DRAMs (as soon as the software is abl
 
 *->As such, this project will **not** be able to support the following RAM types **2144** (Vcc on pin 18), **6116** (24 pin IC), **4116** (requires negative and 12V voltage).
 
-To keep the build costs low, I have only designed one circuit board. If you want to use the ZIP adapter, you need to cut the PCB along the thick white line. Build cost with PCB actually less than 10U$ if you have the material ready. If you have to order everything, it will be more like 20-30U$.
-
-<img src="https://raw.githubusercontent.com/tops4u/Ram-Tester/refs/heads/main/Schematic/IMG_2988.jpeg" width="400px" align="center"/><br/>
-Pre v1.0 PCB build
+As the project progressed, I decided to provide two PCB Versions. A smaller (slightly cheaper) one for SMD and a easy to reproduce Thru-Hole only Version. Both can be found in the _Schematic_ section of this repository. 
