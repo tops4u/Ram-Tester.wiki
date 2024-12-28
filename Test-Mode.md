@@ -10,4 +10,4 @@ If this is the case the LED will lite green then red then steady green.
 Take a Wire at least 10cm long. Connect it to the last pin in the ZIF Socket (having the PCB so that you can read the Text it would be the uppermost on the righthand side). Check that *ALL* DIP Switches are in the OFF Position. 
 With this wire you can now pass thru all contacts on the ZIP and the ZIF Socket. While touching a Pin the Red Light should also illuminate (giving the LED a yellowish light). There are two Exeptions. Pin 15 of the ZIF and PIN 20 of the ZIP (the one all to the right) - where the LED will go off. Also Pin 5 of the ZIP is Ground so nothing will happen. For all other PINs the RED LED should also illuminate while green stays ON. If this is not the case, check your soldering. To disable the Test Mode - see above.
 
-Video on Testmode: ![YouTube](https://youtu.be/t8-MixAbiWc)
+Video on Testmode: [YouTube](https://youtu.be/t8-MixAbiWc)
