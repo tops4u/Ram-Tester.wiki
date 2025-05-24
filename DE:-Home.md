@@ -66,7 +66,9 @@ Der Tester ist für die folgenden DRAM-Chips ausgelegt (sofern softwareseitig im
 - **4464** (64k x 4)
 - **41256/57** (256k x 1)
 - **514256** (256k x 4)
+- **514258** (256k x 4) Static Column
 - **514400** (1M x 4)
+- **514402** (1M x 4) Static Column
 
 Voraussetzungen:
 - GND auf dem letzten Pin und VCC auf dem diagonal gegenüberliegenden Pin.
