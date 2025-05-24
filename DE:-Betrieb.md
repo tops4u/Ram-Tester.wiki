@@ -15,6 +15,7 @@ Jede Zelle wird im Page-Modus adressiert, bei dem eine Zeile gelatcht wird und a
 2. Alle Bits auf '1'.
 3. Wechselnde Bits '01...'.
 4. Wechselnde Bits '10...'.
+5. Pseudo Random Pattern.
 
 ### LED-Funktionalität
 
