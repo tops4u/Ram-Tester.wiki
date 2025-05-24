@@ -15,6 +15,7 @@ Each cell is addressed using Page Mode, where one row is latched, and all column
 2. All bits set to '1'.
 3. Alternating bits '01...'.
 4. Alternating bits '10...'.
+5. Pseudo Random Patterns
 
 ### LED Functionality
 
