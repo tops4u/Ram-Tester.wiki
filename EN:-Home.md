@@ -66,7 +66,10 @@ The tester is designed to support the following DRAM chips (pending software imp
 - **4464** (64k x 4)
 - **41256/57** (256k x 1)
 - **514256** (256k x 4)
+- **514258** (256k x 4) Static Column
 - **514400** (1M x 4)
+- **514402** (1M x 4) Static Column
+
 
 Requirements:
 - GND on the last pin and VCC on the diagonally opposite pin.
